@@ -1,0 +1,423 @@
+@media (max-width:1200px){
+
+    .hero h1{
+
+        font-size:3.8rem;
+
+    }
+
+    .hero-grid{
+
+        gap:50px;
+
+    }
+
+    .dashboard{
+
+        grid-template-columns:240px 1fr;
+
+    }
+
+}
+@media (max-width:992px){
+
+    section{
+
+        padding:90px 0;
+
+    }
+
+    .nav{
+
+        display:none;
+
+    }
+
+    .hamburger{
+
+        display:flex;
+
+    }
+
+    .nav-right{
+
+        display:none;
+
+    }
+
+    .hero{
+
+        padding-top:120px;
+
+    }
+
+    .hero-grid{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .hero-content{
+
+        order:1;
+
+    }
+
+    .hero-preview{
+
+        order:2;
+
+        margin-top:50px;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+    }
+
+    .stats{
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+        gap:35px;
+
+    }
+
+    .feature-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .dashboard{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .dashboard-sidebar{
+
+        border-right:none;
+
+        border-bottom:1px solid var(--border);
+
+    }
+
+    .dashboard-top{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .dashboard-bottom{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .pricing-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .featured{
+
+        transform:none;
+
+    }
+
+    .testimonial-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .why-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .brand-grid{
+
+        grid-template-columns:repeat(3,1fr);
+
+        gap:20px;
+
+    }
+
+    .footer-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+@media (max-width:768px){
+
+    .hero h1{
+
+        font-size:3rem;
+
+    }
+
+    .section-title h2{
+
+        font-size:2.3rem;
+
+    }
+
+    .player-card{
+
+        width:100%;
+
+        max-width:360px;
+
+    }
+
+    .analytics{
+
+        position:relative;
+
+        width:100%;
+
+        top:auto;
+
+        right:auto;
+
+        margin-top:25px;
+
+    }
+
+    .listeners{
+
+        position:relative;
+
+        width:100%;
+
+        left:auto;
+
+        bottom:auto;
+
+        margin-top:25px;
+
+    }
+
+    .feature-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .brand-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .cta-box{
+
+        padding:60px 30px;
+
+    }
+
+    .cta-box h2{
+
+        font-size:2.2rem;
+
+    }
+
+    .cta-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .footer-bottom{
+
+        flex-direction:column;
+
+        gap:20px;
+
+        text-align:center;
+
+    }
+
+}
+@media (max-width:576px){
+
+    .container{
+
+        width:94%;
+
+    }
+
+    .hero{
+
+        padding-top:110px;
+
+    }
+
+    .hero h1{
+
+        font-size:2.4rem;
+
+    }
+
+    .hero p{
+
+        font-size:1rem;
+
+    }
+
+    .stats{
+
+        flex-direction:column;
+
+        gap:25px;
+
+    }
+
+    .player-card{
+
+        padding:22px;
+
+    }
+
+    .album-cover img{
+
+        height:250px;
+
+    }
+
+    .dashboard-main{
+
+        padding:22px;
+
+    }
+
+    .chart-area{
+
+        padding:20px;
+
+    }
+
+    .chart{
+
+        height:220px;
+
+    }
+
+    .pricing-card{
+
+        padding:28px;
+
+    }
+
+    .pricing-card h2{
+
+        font-size:2.4rem;
+
+    }
+
+    .feature-card,
+    .testimonial,
+    .why-card{
+
+        padding:28px;
+
+    }
+
+    .faq-question{
+
+        padding:20px;
+
+        font-size:1rem;
+
+    }
+
+    .faq-answer p{
+
+        padding:0 20px 20px;
+
+    }
+
+    .footer-grid{
+
+        grid-template-columns:1fr;
+
+        gap:40px;
+
+    }
+
+    .footer-links{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+    }
+
+    .scroll-top{
+
+        width:48px;
+
+        height:48px;
+
+        right:20px;
+
+        bottom:20px;
+
+    }
+
+}
+@media (max-width:380px){
+
+    .hero h1{
+
+        font-size:2rem;
+
+    }
+
+    .section-title h2{
+
+        font-size:1.9rem;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .cta-buttons{
+
+        width:100%;
+
+    }
+
+    .brand-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
